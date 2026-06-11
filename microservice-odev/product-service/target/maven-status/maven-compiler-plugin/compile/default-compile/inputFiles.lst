@@ -1,0 +1,10 @@
+/Users/dogadedeakay/Desktop/microservice-odev/product-service/src/main/java/com/odev/productservice/ProductServiceApplication.java
+/Users/dogadedeakay/Desktop/microservice-odev/product-service/src/main/java/com/odev/productservice/common/ApiExceptionHandler.java
+/Users/dogadedeakay/Desktop/microservice-odev/product-service/src/main/java/com/odev/productservice/common/ErrorResponse.java
+/Users/dogadedeakay/Desktop/microservice-odev/product-service/src/main/java/com/odev/productservice/product/Product.java
+/Users/dogadedeakay/Desktop/microservice-odev/product-service/src/main/java/com/odev/productservice/product/ProductController.java
+/Users/dogadedeakay/Desktop/microservice-odev/product-service/src/main/java/com/odev/productservice/product/ProductNotFoundException.java
+/Users/dogadedeakay/Desktop/microservice-odev/product-service/src/main/java/com/odev/productservice/product/ProductRepository.java
+/Users/dogadedeakay/Desktop/microservice-odev/product-service/src/main/java/com/odev/productservice/product/ProductRequest.java
+/Users/dogadedeakay/Desktop/microservice-odev/product-service/src/main/java/com/odev/productservice/product/ProductResponse.java
+/Users/dogadedeakay/Desktop/microservice-odev/product-service/src/main/java/com/odev/productservice/product/ProductService.java
